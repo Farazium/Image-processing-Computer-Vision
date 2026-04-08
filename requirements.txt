@@ -1,0 +1,28 @@
+# AI-Driven Adaptive Traffic Signal System
+# Core Dependencies
+
+# YOLOv8 for object detection
+ultralytics>=8.0.0
+
+# Computer Vision
+opencv-python>=4.8.0
+opencv-python-headless>=4.8.0
+
+# Confluent Kafka for real-time streaming
+confluent-kafka>=2.3.0
+
+# Data handling
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Optional: Vehicle tracking (uncomment if needed)
+# lap>=0.4.0
+# filterpy>=1.4.5
+
+# Optional: Google Cloud integrations (uncomment when ready)
+# google-cloud-aiplatform>=1.38.0
+# google-generativeai>=0.3.0

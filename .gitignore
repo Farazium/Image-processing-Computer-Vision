@@ -1,0 +1,54 @@
+# Git ignore file for Traffic Signal System
+
+# Virtual environment
+venv/
+.venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files (with secrets)
+.env
+
+# Output files
+output/
+*.mp4
+*.avi
+*.jpg
+*.png
+
+# YOLOv8 model files (downloaded automatically)
+*.pt
+yolov8*.pt
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
